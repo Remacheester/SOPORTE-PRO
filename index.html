@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mantenimiento Preventivo y Soporte Remoto</title>
+  <meta name="description" content="Optimización de PC y soporte remoto. Plan Base de optimización y Modo Pro con instalación de programas esenciales.">
+  <meta property="og:title" content="Mantenimiento Preventivo y Soporte Remoto">
+  <meta property="og:description" content="Optimizamos tu PC a distancia y dejamos listo tu paquete de programas esenciales.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <nav class="navbar">
+    <a href="#" class="logo">SOPORTE<span>PRO</span></a>
+    <div class="nav-links">
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#planes">Planes</a>
+      <a href="#faq">Dudas</a>
+    </div>
+  </nav>
+
+  <!-- BIENVENIDA -->
+  <header class="bienvenida">
+    <p class="etiqueta">SOPORTE REMOTO ONLINE</p>
+    <h1>BIENVENIDO A LA TIENDA DE <span>Remacheester</span></h1>
+    <p class="subtitulo">Optimizamos tu PC a distancia y dejamos listo tu equipo con lo esencial para trabajar o estudiar.</p>
+    <a href="#planes" class="boton">Ver planes</a>
+  </header>
+
+  <!-- CÓMO FUNCIONA -->
+  <section id="como-funciona" class="seccion">
+    <h2>¿CÓMO FUNCIONA EL SERVICIO?</h2>
+    <div class="linea"></div>
+
+    <div class="pasos">
+      <div class="paso">
+        <span class="numero">01</span>
+        <h3>ELIGES TU PLAN</h3>
+        <p>Seleccionas optimización base o modo pro y coordinamos la cita por WhatsApp.</p>
+      </div>
+      <div class="paso">
+        <span class="numero">02</span>
+        <h3>CONEXIÓN SEGURA</h3>
+        <p>Nos conectamos vía AnyDesk o RustDesk. Tú ves todo en tu pantalla en tiempo real.</p>
+      </div>
+      <div class="paso">
+        <span class="numero">03</span>
+        <h3>PC LISTA PARA USAR</h3>
+        <p>Verificamos rendimiento y programas instalados, luego cerramos la sesión remota.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANES -->
+  <section id="planes" class="seccion">
+    <h2>ELIGE TU PLAN</h2>
+    <div class="linea"></div>
+
+    <div class="tarjetas">
+      <!-- Plan Base: Solo optimización -->
+      <div class="tarjeta-borde">
+        <article class="tarjeta">
+          <h3>PLAN BASE</h3>
+          <p class="precio">$25 <small>/ pago único</small></p>
+          <ul>
+            <li>Solo optimización del sistema</li>
+            <li>Limpieza profunda de archivos temporales</li>
+            <li>Revisión y ajuste de programas de inicio</li>
+            <li>Actualización de controladores y procesos</li>
+          </ul>
+          <a href="#" class="boton" data-plan="Plan Base - Solo optimización ($10)">Elegir plan</a>
+        </article>
+      </div>
+
+      <!-- Modo Pro: Optimización + Programas esenciales -->
+      <div class="tarjeta-borde pro">
+        <article class="tarjeta">
+          <span class="insignia">RECOMENDADO</span>
+          <h3>📈MODO PRO📈</h3>
+          <p class="precio">$35 <small>/ pago único</small></p>
+          <ul>
+            <li>Todo lo incluido en el Plan Base</li>
+            <li>Instalación de suite Microsoft / Office</li>
+            <li>Navegadores, lector PDF, compresores y códecs</li>
+            <li>Configuración inicial y verificación completa</li>
+          </ul>
+          <a href="#" class="boton boton-naranja" data-plan="Modo Pro - Optimización y programas ($18)">Elegir plan</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS FRECUENTES -->
+  <section id="faq" class="seccion">
+    <h2>PREGUNTAS FRECUENTES</h2>
+    <div class="linea"></div>
+
+    <div class="faq-lista">
+      <details>
+        <summary>¿Qué incluye la instalación de programas en el Modo Pro?</summary>
+        <p>Instalamos el paquete básico de uso diario: suite de Microsoft / Office, navegadores, lector PDF, compresores y utilidades esenciales. Licencias oficiales de pago se coordinan aparte si las requieres.</p>
+      </details>
+
+      <details>
+        <summary>¿Es seguro dar acceso remoto a mi computadora?</summary>
+        <p>Sí. Usamos AnyDesk o RustDesk con códigos temporales. Ves cada acción en vivo y puedes desconectar cuando quieras.</p>
+      </details>
+
+      <details>
+        <summary>¿Cuánto tiempo tarda el mantenimiento?</summary>
+        <p>Entre 40 y 60 minutos en el Plan Base, y hasta 90 minutos en el Modo Pro según la descarga e instalación de programas.</p>
+      </details>
+
+      <details>
+        <summary>¿Pierdo mis archivos, fotos o trabajos?</summary>
+        <p>No. Solo limpiamos caché y archivos temporales del sistema; tus documentos y carpetas personales se mantienen intactos.</p>
+      </details>
+
+      <details>
+        <summary>¿Cuáles son los métodos de pago?</summary>
+        <p>Transferencia bancaria directa o Deuna una vez confirmada la sesión.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>© 2026 MANTENIMIENTO PREVENTIVO <span>|</span> SOPORTE REMOTO</p>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="#" class="whatsapp-flotante" id="btn-consulta">¿Dudas? Escríbenos</a>
+
+  <script>
+    // Cambia este número por tu WhatsApp real (ejemplo: 593987654321)
+    const NUMERO = "593989419636";
+
+    function abrirWhatsApp(texto) {
+      window.open("https://wa.me/" + NUMERO + "?text=" + encodeURIComponent(texto), "_blank");
+    }
+
+    document.querySelectorAll("[data-plan]").forEach(function (boton) {
+      boton.addEventListener("click", function (evento) {
+        evento.preventDefault();
+        const mensaje =
+          "Hola, quiero contratar el " +
+          boton.dataset.plan +
+          ". Mi sistema es Windows ___ y necesito estos programas: ___.";
+        abrirWhatsApp(mensaje);
+      });
+    });
+
+    document.getElementById("btn-consulta").addEventListener("click", function (evento) {
+      evento.preventDefault();
+      abrirWhatsApp("Hola, tengo una consulta sobre el mantenimiento remoto.");
+    });
+  </script>
+</body>
+</html>
