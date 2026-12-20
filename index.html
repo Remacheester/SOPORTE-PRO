@@ -19,14 +19,15 @@
     <div class="nav-links">
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#planes">Planes</a>
+      <a href="#software">Software</a>
       <a href="#faq">Dudas</a>
     </div>
   </nav>
 
   <!-- BIENVENIDA -->
   <header class="bienvenida">
-    <p class="etiqueta">SOPORTE REMOTO ONLINE</p>
-    <h1>BIENVENIDO A LA TIENDA DE <span>Remacheester</span></h1>
+    <p class="etiqueta">// SOPORTE REMOTO ONLINE</p>
+    <h1>BIENVENIDO A LA TIENDA DE <span>MANTENIMIENTO PREVENTIVO</span></h1>
     <p class="subtitulo">Optimizamos tu PC a distancia y dejamos listo tu equipo con lo esencial para trabajar o estudiar.</p>
     <a href="#planes" class="boton">Ver planes</a>
   </header>
@@ -65,7 +66,7 @@
       <div class="tarjeta-borde">
         <article class="tarjeta">
           <h3>PLAN BASE</h3>
-          <p class="precio">$25 <small>/ pago único</small></p>
+          <p class="precio">$10 <small>/ pago único descuento de navidad</small></p>
           <ul>
             <li>Solo optimización del sistema</li>
             <li>Limpieza profunda de archivos temporales</li>
@@ -80,8 +81,8 @@
       <div class="tarjeta-borde pro">
         <article class="tarjeta">
           <span class="insignia">RECOMENDADO</span>
-          <h3>📈MODO PRO📈</h3>
-          <p class="precio">$35 <small>/ pago único</small></p>
+          <h3>MODO PRO</h3>
+          <p class="precio">$20 <small>/ pago único descuento de navidad</small></p>
           <ul>
             <li>Todo lo incluido en el Plan Base</li>
             <li>Instalación de suite Microsoft / Office</li>
@@ -89,6 +90,32 @@
             <li>Configuración inicial y verificación completa</li>
           </ul>
           <a href="#" class="boton boton-naranja" data-plan="Modo Pro - Optimización y programas ($18)">Elegir plan</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOFTWARE OPTIMIZADOR -->
+  <section id="software" class="seccion">
+    <h2>SOFTWARE OPTIMIZADOR</h2>
+    <div class="linea"></div>
+
+    <div class="tarjetas">
+      <div class="tarjeta-borde pro ancha">
+        <article class="tarjeta">
+          <span class="insignia">NUEVO</span>
+          <h3>OPTIMIZADOR PC</h3>
+          <p class="descripcion">Programa sencillo con opciones básicas para mantener tu equipo fluido y liberar memoria RAM con un clic.</p>
+          <p class="precio">$?? <small>/ pago único</small></p>
+          <ul class="opciones">
+            <li>Liberar memoria RAM</li>
+            <li>Limpieza de archivos temporales</li>
+            <li>Control de programas de inicio</li>
+            <li>Vaciado de papelera y caché</li>
+            <li>Interfaz simple, un solo clic</li>
+            <li>Compatible con Windows 10 y 11</li>
+          </ul>
+          <a href="#" class="boton boton-naranja" id="btn-software">Software en desarrollo :p</a>
         </article>
       </div>
     </div>
@@ -124,6 +151,10 @@
         <summary>¿Cuáles son los métodos de pago?</summary>
         <p>Transferencia bancaria directa o Deuna una vez confirmada la sesión.</p>
       </details>
+      <details>
+        <summary>¿Es seguro el software CHEESTERPROCLEANER?</summary>
+        <p>Es seguro y optimizado creado con el lenguaje Rust.</p>
+      </details>
     </div>
   </section>
 
@@ -152,6 +183,11 @@
           ". Mi sistema es Windows ___ y necesito estos programas: ___.";
         abrirWhatsApp(mensaje);
       });
+    });
+
+    document.getElementById("btn-software").addEventListener("click", function (evento) {
+      evento.preventDefault();
+      abrirWhatsApp("Hola, quiero el Software Optimizador. Mi versión de Windows es ___.");
     });
 
     document.getElementById("btn-consulta").addEventListener("click", function (evento) {
